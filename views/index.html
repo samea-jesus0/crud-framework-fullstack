@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de Usuarios</title>
+</head>
+<body>
+    <h1>Usuarios Cadastrados</h1>
+
+    {% if message %}
+        <p><strong>{{ message }}</strong></p>
+    {% endif %}
+
+    <ul>
+        {% for user in users %}
+            <li>{{ user.nome }} - {{ user.email }} - {{ user.cpf }}</li>
+        {% else %}
+            <li>Nenhum usuario cadastrado.</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Cadastrar Usuario</h2>
+    <form action="/usuario" method="post">
+        <input type="text" name="id_usuario" placeholder="ID">
+        <input type="text" name="nome" placeholder="Nome">
+        <input type="email" name="email" placeholder="Email">
+        <input type="password" name="senha" placeholder="Senha">
+        <input type="text" name="cpf" placeholder="CPF">
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <h2>Procurar Usuario por CPF</h2>
+    <form action="/usuario/busca" method="post">
+        <input type="text" name="cpf" placeholder="Digite o CPF do usuario">
+        <button type="submit">Procurar</button>
+    </form>
+
+    {% if selected_user %}
+        <p>
+            Encontrado: {{ selected_user.nome }} - {{ selected_user.email }} - {{ selected_user.cpf }}
+        </p>
+    {% endif %}
+
+    <h2>Deletar Usuario por CPF</h2>
+    <form action="/usuario/delete" method="post">
+        <input type="text" name="cpf" placeholder="Digite o CPF do usuario">
+        <button type="submit">Deletar</button>
+    </form>
+</body>
+</html>
