@@ -2,6 +2,11 @@
 
 Aplicacao simples em Flask para cadastro, listagem, busca e remoção de usuarios, organizada em padrao MVC.
 
+## Integrantes
+- Diogo Antonny | RA: 2403613
+- Sâmea Silva | RA: 2403698
+- Alessandra Shiguemori | RA: 2404075
+
 ## Tecnologias
 - Python 3
 - Flask
