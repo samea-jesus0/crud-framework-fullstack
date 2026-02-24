@@ -6,6 +6,7 @@ Aplicacao simples em Flask para cadastro, listagem, busca e remoção de usuario
 - Diogo Antonny | RA: 2403613
 - Sâmea Silva | RA: 2403698
 - Alessandra Shiguemori | RA: 2404075
+- Felipe | RA: 2404017
 
 ## Tecnologias
 - Python 3
